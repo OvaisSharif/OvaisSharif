@@ -10,7 +10,7 @@
 📍 **UAE**
 
 <p align="center">
-  <a href="YOUR_PORTFOLIO_URL">
+  <a href="https://ovais-portfolio.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
   <a href="YOUR_LINKEDIN_URL">
@@ -32,50 +32,103 @@
 
 ## ▸ About Me
 
-<div align="center">
-
 I'm a **Frontend Engineer with 4+ years of professional experience** building responsive, scalable web applications, B2B/B2C platforms, admin dashboards, and AI-powered user experiences.
 
 I specialize in **React.js, Next.js, JavaScript, and TypeScript**, with hands-on experience in frontend architecture, state management, REST API integration, and performance optimization.
 
 I enjoy transforming complex requirements and Figma designs into **clean, reusable, and production-ready interfaces**, focusing on maintainability, performance, and user experience.
 
-</div>
-
 ### What I Bring
 
-<div align="center">
+<table align="left">
+  <tr>
+    <th align="left">Area</th>
+    <th align="left">Expertise</th>
+  </tr>
+  <tr>
+    <td><strong>Frontend</strong></td>
+    <td>React.js, Next.js, JavaScript, TypeScript</td>
+  </tr>
+  <tr>
+    <td><strong>UI Engineering</strong></td>
+    <td>Reusable Components, Responsive Design, Figma to UI</td>
+  </tr>
+  <tr>
+    <td><strong>State Management</strong></td>
+    <td>Redux, Redux-Thunk, Context API</td>
+  </tr>
+  <tr>
+    <td><strong>API Integration</strong></td>
+    <td>REST APIs, Dynamic Data Handling</td>
+  </tr>
+  <tr>
+    <td><strong>Performance</strong></td>
+    <td>Lazy Loading, Memoization, Code Splitting, Core Web Vitals</td>
+  </tr>
+  <tr>
+    <td><strong>Testing</strong></td>
+    <td>Jest, React Testing Library</td>
+  </tr>
+  <tr>
+    <td><strong>AI Integration</strong></td>
+    <td>AI-powered Chatbots, Live Search APIs</td>
+  </tr>
+  <tr>
+    <td><strong>Tools</strong></td>
+    <td>Git, Bitbucket, GitHub Actions, Vite, Webpack, Postman, Figma</td>
+  </tr>
+</table>
 
-| Area | Expertise |
-|:---:|:---|
-| **Frontend** | React.js, Next.js, JavaScript, TypeScript |
-| **UI Engineering** | Reusable Components, Responsive Design, Figma to UI |
-| **State Management** | Redux, Redux-Thunk, Context API |
-| **API Integration** | REST APIs, Dynamic Data Handling |
-| **Performance** | Lazy Loading, Memoization, Code Splitting, Core Web Vitals |
-| **Testing** | Jest, React Testing Library |
-| **AI Integration** | AI-powered Chatbots, Live Search APIs |
-| **Tools** | Git, Bitbucket, GitHub Actions, Vite, Webpack, Postman |
-
-</div>
+<br clear="all"/>
 
 ---
 
 ## ▸ Career Highlights
 
-<div align="center">
+<table align="left">
+  <tr>
+    <th align="center"></th>
+    <th align="left">Achievement</th>
+    <th align="left">Impact</th>
+  </tr>
+  <tr>
+    <td align="center"><code>01</code></td>
+    <td><strong>Professional Experience</strong></td>
+    <td>4+ years in frontend engineering</td>
+  </tr>
+  <tr>
+    <td align="center"><code>02</code></td>
+    <td><strong>AI Integration</strong></td>
+    <td>Integrated AI-powered features and live search APIs</td>
+  </tr>
+  <tr>
+    <td align="center"><code>03</code></td>
+    <td><strong>User Experience</strong></td>
+    <td>Improved student navigation and onboarding by <strong>30%</strong></td>
+  </tr>
+  <tr>
+    <td align="center"><code>04</code></td>
+    <td><strong>AI-powered Search</strong></td>
+    <td>Reduced research time by approximately <strong>80%</strong></td>
+  </tr>
+  <tr>
+    <td align="center"><code>05</code></td>
+    <td><strong>Performance</strong></td>
+    <td>Improved application loading performance by <strong>20%</strong></td>
+  </tr>
+  <tr>
+    <td align="center"><code>06</code></td>
+    <td><strong>User Engagement</strong></td>
+    <td>Increased chatbot user engagement by <strong>35%</strong></td>
+  </tr>
+  <tr>
+    <td align="center"><code>07</code></td>
+    <td><strong>Frontend Architecture</strong></td>
+    <td>Developed reusable and maintainable React components</td>
+  </tr>
+</table>
 
-| | Achievement | Impact |
-|:--:|:---|:---|
-| `01` | **Professional Experience** | 4+ years in frontend engineering |
-| `02` | **AI Integration** | Integrated AI-powered features and live search APIs |
-| `03` | **User Experience** | Improved student navigation and onboarding by **30%** |
-| `04` | **AI-powered Search** | Reduced research time by approximately **80%** |
-| `05` | **Performance** | Improved application loading performance by **20%** |
-| `06` | **User Engagement** | Increased chatbot user engagement by **35%** |
-| `07` | **Frontend Architecture** | Built reusable and maintainable React components |
-
-</div>
+<br clear="all"/>
 
 ---
 
@@ -83,7 +136,7 @@ I enjoy transforming complex requirements and Figma designs into **clean, reusab
 
 ### `01` Frontend
 
-<p align="center">
+<p align="left">
   <img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
@@ -97,15 +150,14 @@ I enjoy transforming complex requirements and Figma designs into **clean, reusab
 
 ### `02` Backend & APIs
 
-<p align="center">
+<p align="left">
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
   <img src="https://img.shields.io/badge/REST_APIs-111827?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
 </p>
 
 ### `03` State Management
 
-<p align="center">
+<p align="left">
   <img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white"/>
   <img src="https://img.shields.io/badge/Redux_Thunk-764ABC?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Context_API-149ECA?style=for-the-badge"/>
@@ -113,7 +165,7 @@ I enjoy transforming complex requirements and Figma designs into **clean, reusab
 
 ### `04` AI & Integrations
 
-<p align="center">
+<p align="left">
   <img src="https://img.shields.io/badge/AI_Applications-412991?style=for-the-badge&logo=openai&logoColor=white"/>
   <img src="https://img.shields.io/badge/AI_Chatbots-111827?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Live_Search_APIs-0EA5E9?style=for-the-badge"/>
@@ -121,7 +173,7 @@ I enjoy transforming complex requirements and Figma designs into **clean, reusab
 
 ### `05` Tools & Workflow
 
-<p align="center">
+<p align="left">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   <img src="https://img.shields.io/badge/Bitbucket-0052CC?style=for-the-badge&logo=bitbucket&logoColor=white"/>
@@ -135,8 +187,6 @@ I enjoy transforming complex requirements and Figma designs into **clean, reusab
 ---
 
 ## ▸ Engineering Focus
-
-<div align="center">
 
 ```text
 ┌─────────────────────────────────────────┐
@@ -155,71 +205,55 @@ I enjoy transforming complex requirements and Figma designs into **clean, reusab
 │                   ↓                     │
 │       Performance · Scalability         │
 │                   ↓                     │
-│           Better User Experience        │
+│          Better User Experience         │
 │                                         │
 └─────────────────────────────────────────┘
 ```
-
-</div>
 
 ---
 
 ## ▸ Featured Projects
 
-<div align="center">
-
 ### Talkk.AI — Conversation AI WebApp
 
-**Next.js · Node.js · Sass · Bootstrap**
+**Tech Stack:** Next.js · Node.js · Sass · Bootstrap · TalkCMS
 
-Building interactive chatbot interfaces, reusable conversation components, and dynamic UI widgets.
-
-**35% increase in user engagement.**
-
----
+- Developed interactive chatbot interfaces and dynamic conversation flows.
+- Built reusable React components for chatbot responses and UI widgets.
+- Collaborated with backend and AI teams to integrate real-time AI responses.
+- Contributed to a **35% increase in user engagement**.
 
 ### RMA QMS — Mortgage WebApp
 
-**React.js · Node.js · Redux · Sass · Bootstrap**
+**Tech Stack:** React.js · Node.js · Redux · Sass · Bootstrap
 
-Developing reusable React components, managing application state, and optimizing frontend rendering.
-
-**20% improvement in page-loading performance.**
-
-</div>
+- Developed reusable React components for consistent application interfaces.
+- Optimized React rendering and component structure.
+- Implemented Redux for efficient application state management.
+- Improved page-loading performance by **20%**.
 
 ---
 
 ## ▸ Currently
 
-<div align="center">
-
-* Strengthening my **JavaScript, TypeScript, and React.js** fundamentals.
-* Practicing **Data Structures and Algorithms**.
-* Exploring **Applied AI and AI Engineering**.
-* Learning **software architecture and scalable application design**.
-* Building practical projects using modern frontend and AI technologies.
-
-</div>
+- Strengthening my **JavaScript, TypeScript, and React.js** fundamentals.
+- Practicing **Data Structures and Algorithms**.
+- Exploring **Applied AI and AI Engineering**.
+- Learning **software architecture and scalable application design**.
+- Building practical projects using modern frontend and AI technologies.
 
 ---
 
 ## ▸ Let's Connect
 
-<div align="center">
-
 I'm always interested in discussing **software engineering, frontend architecture, React.js, Next.js, AI-powered applications, and interesting technical challenges.**
 
-### `Build. Learn. Optimize. Ship.`
+**Build. Learn. Optimize. Ship.**
 
-<br/>
-
-<a href="YOUR_PORTFOLIO_URL">
-  <img src="https://img.shields.io/badge/View_My_Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-<br/><br/>
+<p align="left">
+  <a href="https://ovais-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/View_My_Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white"/>
+  </a>
+</p>
 
 **Thanks for visiting my profile.** 🚀
-
-</div>
