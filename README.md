@@ -2,7 +2,7 @@
 
 # Hi, I'm Ovais Sharif 👋
 
-### Software Engineer · Full Stack Developer · React.js · Next.js · Python · FastAPI
+### Software Engineer | Full Stack Development | React.js | Next.js | Python | FastAPI
 
 **Building scalable, high-performance web applications and AI-powered solutions.**
 
@@ -31,9 +31,9 @@
 
 ## ▸ About Me
 
-I'm a **Software Engineer with 4+ years of professional experience** building responsive, scalable web applications, B2B/B2C platforms, admin dashboards, and AI-powered user experiences.
+I'm a **Software Engineer with 4+ years of professional experience** building scalable web applications, B2B/B2C platforms, admin dashboards, and AI-powered user experiences.
 
-My technical expertise spans **Frontend Development, Backend Development, API Integration, and Application Architecture**, working with technologies such as React.js, Next.js, JavaScript, TypeScript, Python, FastAPI, and Node.js.
+My technical expertise spans **Full Stack Development, Application Architecture, API Integration, and AI-powered Applications**, working with technologies such as React.js, Next.js, JavaScript, TypeScript, Python, FastAPI, and Node.js.
 
 I enjoy transforming complex business requirements into clean, maintainable, and production-ready software solutions, with a strong focus on performance, scalability, and user experience.
 
@@ -72,7 +72,7 @@ I've worked on AI-powered applications, conversation AI platforms, mortgage appl
 
 ### `01` Frontend Development
 
-<p>
+<p align="left">
   <img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React.js"/>
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
@@ -83,7 +83,7 @@ I've worked on AI-powered applications, conversation AI platforms, mortgage appl
 
 ### `02` Backend Development & APIs
 
-<p>
+<p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
@@ -92,7 +92,7 @@ I've worked on AI-powered applications, conversation AI platforms, mortgage appl
 
 ### `03` Styling & UI Engineering
 
-<p>
+<p align="left">
   <img src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white" alt="Sass"/>
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap"/>
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
@@ -101,7 +101,7 @@ I've worked on AI-powered applications, conversation AI platforms, mortgage appl
 
 ### `04` State Management & Databases
 
-<p>
+<p align="left">
   <img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="Redux"/>
   <img src="https://img.shields.io/badge/Context_API-149ECA?style=for-the-badge" alt="Context API"/>
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
@@ -109,14 +109,14 @@ I've worked on AI-powered applications, conversation AI platforms, mortgage appl
 
 ### `05` AI & Integrations
 
-<p>
+<p align="left">
   <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API"/>
   <img src="https://img.shields.io/badge/AI_Applications-6366F1?style=for-the-badge" alt="AI Applications"/>
 </p>
 
 ### `06` Tools, Testing & Workflow
 
-<p>
+<p align="left">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   <img src="https://img.shields.io/badge/Bitbucket-0052CC?style=for-the-badge&logo=bitbucket&logoColor=white" alt="Bitbucket"/>
@@ -130,36 +130,34 @@ I've worked on AI-powered applications, conversation AI platforms, mortgage appl
 
 ## ▸ Professional Experience
 
-### Software Engineering Experience
+### Software Engineer — Jazal Engineering & Contracting LLC
 
-**Frontend Engineer — Jazal Engineering & Contracting LLC**
-
-`Mar 2026 – Sep 2026`
+`Mar 2026 – Sep 2026` | UAE
 
 - Developed and maintained responsive web interfaces across desktop, tablet, and mobile platforms.
-- Built reusable frontend components, reducing code duplication and improving maintainability.
-- Collaborated on application enhancements and feature updates to improve development efficiency.
+- Built reusable frontend components, reducing code duplication and improving application maintainability.
+- Collaborated on application enhancements, feature updates, and improving development efficiency.
 
-**Frontend Engineer — Seed Global Education**
+### Software Engineer — Seed Global Education
 
 `Feb 2025 – Jan 2026`
 
-- Developed scalable React.js applications and admin dashboards for B2B and B2C platforms.
+- Developed scalable web applications and admin dashboards for B2B and B2C platforms using React.js.
 - Implemented dynamic interfaces for study-abroad search and application management.
 - Integrated AI-powered features and live search APIs for university, course, and scholarship information.
 - Improved student navigation and onboarding experience by 30%.
 - Contributed to AI-powered search functionality that reduced research time by approximately 80%.
 
-**Associate Frontend Engineer — Gray Matrix Solutions**
+### Software Engineer — Gray Matrix Solutions
 
 `Feb 2023 – Dec 2024`
 
-- Developed responsive web applications using React.js, Next.js, JavaScript, Redux, Sass, and Bootstrap.
+- Developed responsive and scalable web applications using React.js, Next.js, JavaScript, Redux, Sass, and Bootstrap.
 - Integrated REST APIs and managed application data and state.
 - Collaborated with backend and AI engineering teams to deliver production-ready applications.
-- Worked on conversation AI and mortgage management applications.
+- Contributed to conversation AI and mortgage management applications.
 
-**Junior Frontend Engineer — MAK BYTE**
+### Software Engineer — MAK BYTE
 
 `Jul 2022 – Jan 2023`
 
