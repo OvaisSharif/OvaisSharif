@@ -1,30 +1,29 @@
+ <div align="center">
 
-<div align="center">
+# Hi, I'm Ovais Sharif 👋
 
-# Hi, I'm Ovais Sharif
+### Software Engineer · Full Stack Developer · React.js · Next.js · Python · FastAPI
 
-### Frontend Engineer · React.js · Next.js · TypeScript
-
-**Building responsive, scalable, and high-performance web experiences.**
+**Building scalable, high-performance web applications and AI-powered solutions.**
 
 📍 **UAE**
 
-<p align="center">
+<p>
   <a href="https://ovais-portfolio.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
   </a>
   <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:sharifovais61@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   <a href="https://github.com/OvaisSharif">
-    <img src="https://img.shields.io/badge/GitHub-020617?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GitHub-020617?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=OvaisSharif&label=Profile%20Views&color=0ea5e9&style=flat" />
+<img src="https://komarev.com/ghpvc/?username=OvaisSharif&label=Profile%20Views&color=0ea5e9&style=flat" alt="Profile Views"/>
 
 </div>
 
@@ -32,228 +31,226 @@
 
 ## ▸ About Me
 
-I'm a **Frontend Engineer with 4+ years of professional experience** building responsive, scalable web applications, B2B/B2C platforms, admin dashboards, and AI-powered user experiences.
+I'm a **Software Engineer with 4+ years of professional experience** building responsive, scalable web applications, B2B/B2C platforms, admin dashboards, and AI-powered user experiences.
 
-I specialize in **React.js, Next.js, JavaScript, and TypeScript**, with hands-on experience in frontend architecture, state management, REST API integration, and performance optimization.
+My technical expertise spans **Frontend Development, Backend Development, API Integration, and Application Architecture**, working with technologies such as React.js, Next.js, JavaScript, TypeScript, Python, FastAPI, and Node.js.
 
-I enjoy transforming complex requirements and Figma designs into **clean, reusable, and production-ready interfaces**, focusing on maintainability, performance, and user experience.
+I enjoy transforming complex business requirements into clean, maintainable, and production-ready software solutions, with a strong focus on performance, scalability, and user experience.
+
+I've worked on AI-powered applications, conversation AI platforms, mortgage applications, and study-abroad platforms, collaborating with cross-functional teams to build reliable digital products.
 
 ### What I Bring
 
-<table align="left">
-  <tr>
-    <th align="left">Area</th>
-    <th align="left">Expertise</th>
-  </tr>
-  <tr>
-    <td><strong>Frontend</strong></td>
-    <td>React.js, Next.js, JavaScript, TypeScript</td>
-  </tr>
-  <tr>
-    <td><strong>UI Engineering</strong></td>
-    <td>Reusable Components, Responsive Design, Figma to UI</td>
-  </tr>
-  <tr>
-    <td><strong>State Management</strong></td>
-    <td>Redux, Redux-Thunk, Context API</td>
-  </tr>
-  <tr>
-    <td><strong>API Integration</strong></td>
-    <td>REST APIs, Dynamic Data Handling</td>
-  </tr>
-  <tr>
-    <td><strong>Performance</strong></td>
-    <td>Lazy Loading, Memoization, Code Splitting, Core Web Vitals</td>
-  </tr>
-  <tr>
-    <td><strong>Testing</strong></td>
-    <td>Jest, React Testing Library</td>
-  </tr>
-  <tr>
-    <td><strong>AI Integration</strong></td>
-    <td>AI-powered Chatbots, Live Search APIs</td>
-  </tr>
-  <tr>
-    <td><strong>Tools</strong></td>
-    <td>Git, Bitbucket, GitHub Actions, Vite, Webpack, Postman, Figma</td>
-  </tr>
-</table>
-
-<br clear="all"/>
+- **Frontend Development** — React.js, Next.js, JavaScript, TypeScript
+- **Backend Development** — Python, FastAPI, Node.js
+- **API Development & Integration** — RESTful APIs, Backend Integration
+- **Application Architecture** — Reusable Components, Modular Architecture, Scalable Applications
+- **State Management** — Redux, Redux-Thunk, Context API
+- **Database & Data Integration** — MongoDB
+- **Performance Engineering** — Lazy Loading, Memoization, Code Splitting, Core Web Vitals
+- **AI Applications** — AI-powered Chatbots, LLM Integration, AI Feature Integration
+- **Testing & Quality** — Jest, React Testing Library
+- **Development Workflow** — Git, Bitbucket, GitHub Actions, Vite, Webpack, Postman
 
 ---
 
 ## ▸ Career Highlights
 
-<table align="left">
-  <tr>
-    <th align="center"></th>
-    <th align="left">Achievement</th>
-    <th align="left">Impact</th>
-  </tr>
-  <tr>
-    <td align="center"><code>01</code></td>
-    <td><strong>Professional Experience</strong></td>
-    <td>4+ years in frontend engineering</td>
-  </tr>
-  <tr>
-    <td align="center"><code>02</code></td>
-    <td><strong>AI Integration</strong></td>
-    <td>Integrated AI-powered features and live search APIs</td>
-  </tr>
-  <tr>
-    <td align="center"><code>03</code></td>
-    <td><strong>User Experience</strong></td>
-    <td>Improved student navigation and onboarding by <strong>30%</strong></td>
-  </tr>
-  <tr>
-    <td align="center"><code>04</code></td>
-    <td><strong>AI-powered Search</strong></td>
-    <td>Reduced research time by approximately <strong>80%</strong></td>
-  </tr>
-  <tr>
-    <td align="center"><code>05</code></td>
-    <td><strong>Performance</strong></td>
-    <td>Improved application loading performance by <strong>20%</strong></td>
-  </tr>
-  <tr>
-    <td align="center"><code>06</code></td>
-    <td><strong>User Engagement</strong></td>
-    <td>Increased chatbot user engagement by <strong>35%</strong></td>
-  </tr>
-  <tr>
-    <td align="center"><code>07</code></td>
-    <td><strong>Frontend Architecture</strong></td>
-    <td>Developed reusable and maintainable React components</td>
-  </tr>
-</table>
-
-<br clear="all"/>
+| Area | Achievement |
+|:---|:---|
+| `01` **Software Engineering** | 4+ years of professional experience |
+| `02` **Frontend Architecture** | Developed reusable and maintainable application components |
+| `03` **AI Integration** | Integrated AI-powered features and live search APIs |
+| `04` **User Experience** | Improved student navigation and onboarding by 30% |
+| `05` **AI-powered Search** | Reduced research time by approximately 80% |
+| `06` **Application Performance** | Improved page-loading performance by 20% |
+| `07` **Product Development** | Contributed to B2B, B2C, admin dashboard, and AI applications |
 
 ---
 
 ## ▸ Tech Stack
 
-### `01` Frontend
+### `01` Frontend Development
 
-<p align="left">
-  <img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
+<p>
+  <img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React.js"/>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
 </p>
 
-### `02` Backend & APIs
+### `02` Backend Development & APIs
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/REST_APIs-111827?style=for-the-badge"/>
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/REST_APIs-111827?style=for-the-badge" alt="REST APIs"/>
 </p>
 
-### `03` State Management
+### `03` Styling & UI Engineering
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Redux_Thunk-764ABC?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Context_API-149ECA?style=for-the-badge"/>
+<p>
+  <img src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white" alt="Sass"/>
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"/>
 </p>
 
-### `04` AI & Integrations
+### `04` State Management & Databases
 
-<p align="left">
-  <img src="https://img.shields.io/badge/AI_Applications-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AI_Chatbots-111827?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Live_Search_APIs-0EA5E9?style=for-the-badge"/>
+<p>
+  <img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="Redux"/>
+  <img src="https://img.shields.io/badge/Context_API-149ECA?style=for-the-badge" alt="Context API"/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
 </p>
 
-### `05` Tools & Workflow
+### `05` AI & Integrations
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bitbucket-0052CC?style=for-the-badge&logo=bitbucket&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Webpack-8DD6F9?style=for-the-badge&logo=webpack&logoColor=black"/>
+<p>
+  <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API"/>
+  <img src="https://img.shields.io/badge/AI_Applications-6366F1?style=for-the-badge" alt="AI Applications"/>
+</p>
+
+### `06` Tools, Testing & Workflow
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/Bitbucket-0052CC?style=for-the-badge&logo=bitbucket&logoColor=white" alt="Bitbucket"/>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
+  <img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white" alt="Jest"/>
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
+  <img src="https://img.shields.io/badge/Webpack-8DD6F9?style=for-the-badge&logo=webpack&logoColor=black" alt="Webpack"/>
 </p>
 
 ---
 
-## ▸ Engineering Focus
+## ▸ Professional Experience
 
-```text
-┌─────────────────────────────────────────┐
-│                                         │
-│          Frontend Engineering           │
-│                   ↓                     │
-│     React.js · Next.js · TypeScript     │
-│                   ↓                     │
-│       Component Architecture            │
-│                   ↓                     │
-│       State & Data Management           │
-│                   ↓                     │
-│          REST API Integration           │
-│                   ↓                     │
-│        AI-powered Applications          │
-│                   ↓                     │
-│       Performance · Scalability         │
-│                   ↓                     │
-│          Better User Experience         │
-│                                         │
-└─────────────────────────────────────────┘
-```
+### Software Engineering Experience
+
+**Frontend Engineer — Jazal Engineering & Contracting LLC**
+
+`Mar 2026 – Sep 2026`
+
+- Developed and maintained responsive web interfaces across desktop, tablet, and mobile platforms.
+- Built reusable frontend components, reducing code duplication and improving maintainability.
+- Collaborated on application enhancements and feature updates to improve development efficiency.
+
+**Frontend Engineer — Seed Global Education**
+
+`Feb 2025 – Jan 2026`
+
+- Developed scalable React.js applications and admin dashboards for B2B and B2C platforms.
+- Implemented dynamic interfaces for study-abroad search and application management.
+- Integrated AI-powered features and live search APIs for university, course, and scholarship information.
+- Improved student navigation and onboarding experience by 30%.
+- Contributed to AI-powered search functionality that reduced research time by approximately 80%.
+
+**Associate Frontend Engineer — Gray Matrix Solutions**
+
+`Feb 2023 – Dec 2024`
+
+- Developed responsive web applications using React.js, Next.js, JavaScript, Redux, Sass, and Bootstrap.
+- Integrated REST APIs and managed application data and state.
+- Collaborated with backend and AI engineering teams to deliver production-ready applications.
+- Worked on conversation AI and mortgage management applications.
+
+**Junior Frontend Engineer — MAK BYTE**
+
+`Jul 2022 – Jan 2023`
+
+- Developed responsive web applications using React.js, JavaScript, Bootstrap, and CSS.
+- Integrated REST APIs and implemented reusable frontend components.
+- Collaborated with cross-functional teams to understand requirements and improve application workflows.
 
 ---
 
 ## ▸ Featured Projects
 
-### Talkk.AI — Conversation AI WebApp
+### `01` Talkk.AI — Conversation AI WebApp
 
 **Tech Stack:** Next.js · Node.js · Sass · Bootstrap · TalkCMS
 
 - Developed interactive chatbot interfaces and dynamic conversation flows.
-- Built reusable React components for chatbot responses and UI widgets.
-- Collaborated with backend and AI teams to integrate real-time AI responses.
-- Contributed to a **35% increase in user engagement**.
+- Implemented reusable React components for chatbot responses and UI widgets.
+- Collaborated with backend and AI engineering teams to synchronize data flow and AI model outputs.
+- Contributed to a 35% increase in user engagement.
 
-### RMA QMS — Mortgage WebApp
+### `02` RMA QMS — Mortgage WebApp
 
 **Tech Stack:** React.js · Node.js · Redux · Sass · Bootstrap
 
-- Developed reusable React components for consistent application interfaces.
+- Designed and implemented reusable React components.
 - Optimized React rendering and component structure.
-- Implemented Redux for efficient application state management.
-- Improved page-loading performance by **20%**.
+- Improved page-loading performance by 20%.
+- Used Redux for efficient application-wide state management.
+
+---
+
+## ▸ Engineering Focus
+
+<div align="center">
+
+```text
+┌────────────────────────────────────────┐
+│                                        │
+│          SOFTWARE ENGINEERING          │
+│                   ↓                    │
+│         APPLICATION ARCHITECTURE       │
+│                   ↓                    │
+│       ┌────────────┴────────────┐      │
+│       ↓                         ↓      │
+│  FRONTEND                  BACKEND     │
+│       ↓                         ↓      │
+│  React.js                    Python    │
+│  Next.js                     FastAPI   │
+│  TypeScript                  Node.js   │
+│       └────────────┬────────────┘      │
+│                    ↓                   │
+│              REST APIs                 │
+│                    ↓                   │
+│          DATABASE INTEGRATION          │
+│                    ↓                   │
+│          AI-POWERED APPLICATIONS       │
+│                    ↓                   │
+│       PERFORMANCE & SCALABILITY       │
+│                                        │
+└────────────────────────────────────────┘
+```
+
+</div>
 
 ---
 
 ## ▸ Currently
 
-- Strengthening my **JavaScript, TypeScript, and React.js** fundamentals.
-- Practicing **Data Structures and Algorithms**.
-- Exploring **Applied AI and AI Engineering**.
-- Learning **software architecture and scalable application design**.
-- Building practical projects using modern frontend and AI technologies.
+- Strengthening Data Structures and Algorithms.
+- Deepening knowledge of JavaScript, TypeScript, and Python.
+- Exploring software architecture and system design.
+- Developing practical backend applications using Python and FastAPI.
+- Exploring Applied AI and AI-powered application development.
+- Building scalable full-stack applications and improving engineering fundamentals.
 
 ---
 
 ## ▸ Let's Connect
 
-I'm always interested in discussing **software engineering, frontend architecture, React.js, Next.js, AI-powered applications, and interesting technical challenges.**
+I'm always interested in discussing **Software Engineering, Full Stack Development, React.js, Next.js, Python, FastAPI, Application Architecture, AI Applications, and interesting engineering challenges.**
 
-**Build. Learn. Optimize. Ship.**
+<div align="center">
 
-<p align="left">
+### `Build. Engineer. Optimize. Ship.` 🚀
+
+<p>
   <a href="https://ovais-portfolio.vercel.app/">
-    <img src="https://img.shields.io/badge/View_My_Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white"/>
+    <img src="https://img.shields.io/badge/View_My_Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="View Portfolio"/>
   </a>
 </p>
 
-**Thanks for visiting my profile.** 🚀
+**Thanks for visiting my profile!**
+
+</div>
